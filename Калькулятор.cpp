@@ -43,6 +43,10 @@ int main()
             cout << "Частное чисел: " << result;
         }
     }
+    if (znak == '^')
+    {
+        cout << "Степень числа: " << pow(x, y);
+    }
 
     return 0;
     system("pause");
