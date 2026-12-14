@@ -48,6 +48,10 @@ int main()
         cout << "Степень числа: " << pow(x, y);
     }
 
+    if (znak == 'S')
+    {
+        cout << "Корень числа: " << sqrt(x);
+    }
     return 0;
     system("pause");
 }
