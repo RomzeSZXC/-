@@ -18,17 +18,17 @@ int main()
     
     if (znak == '+')
     {
-        cout << "Сумма чисел: " << x + y;
+        cout << "Сумма чиселек: " << x + y;
     }
 
     if (znak == '-')
     {
-        cout << "Разность чисел: " << x - y;
+        cout << "Разность чиселек: " << x - y;
     }
 
     if (znak == '*')
     {
-        cout << "Произведение чисел: " << x * y;
+        cout << "Произведение чиселек: " << x * y;
     }
 
     if (znak == '/')
@@ -40,7 +40,7 @@ int main()
         }
         else {
             double result = static_cast<double>(x) / y;
-            cout << "Частное чисел: " << result;
+            cout << "Частное чиселек: " << result;
         }
     }
 
