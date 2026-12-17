@@ -44,7 +44,7 @@ int parse_int(const string& input) {
 
 int main()
 {
-    system("chcp 1251 > nul");
+    system("chcp 65001 > nul");
     system("cls");
 
     cout << "Калькулятор (+, -, *, /, ^, R - корень)\n";
